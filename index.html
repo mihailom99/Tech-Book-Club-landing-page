@@ -13,52 +13,64 @@
 
     <title>Frontend Mentor | Tech book club</title>
 
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
     <main>
       <div class="heroContainer">
         <img src="./assets/images/logo.svg" alt="Tech Book Club Logo" />
 
-        <div class="heroContent">
-          <h1>Join the ultimate tech book club</h1>
+        <div class="heroDesktopDesignWrapper">
+          <div class="heroContent">
+            <h1>Join the ultimate tech book club</h1>
 
-          <p>
-            Turn your reading time into learning time with fellow tech
-            enthusiasts. Get curated recommendations, join vibrant discussions,
-            and level up your skills one chapter at a time.
-          </p>
+            <p>
+              Turn your reading time into learning time with fellow tech
+              enthusiasts. Get curated recommendations, join vibrant
+              discussions, and level up your skills one chapter at a time.
+            </p>
 
-          <button>
-            Review membership options
-            <img src="./assets/images/icon-arrow-down.svg" alt="" />
-          </button>
-          <div class="reviewBlock">
-            <img src="./assets/images/image-avatars.webp" alt="User avatars" />
-            <div class="reviewContent">
-              <div class="ratingStars">
-                <img src="./assets/images/icon-star.svg" alt="" />
-                <img src="./assets/images/icon-star.svg" alt="" />
-                <img src="./assets/images/icon-star.svg" alt="" />
-                <img src="./assets/images/icon-star.svg" alt="" />
-                <img src="./assets/images/icon-star.svg" alt="" />
+            <button>
+              Review membership options
+              <img src="./assets/images/icon-arrow-down.svg" alt="" />
+            </button>
+            <div class="reviewBlock">
+              <img
+                src="./assets/images/image-avatars.webp"
+                alt="User avatars"
+              />
+              <div class="reviewContent">
+                <div class="ratingStars">
+                  <img src="./assets/images/icon-star.svg" alt="" />
+                  <img src="./assets/images/icon-star.svg" alt="" />
+                  <img src="./assets/images/icon-star.svg" alt="" />
+                  <img src="./assets/images/icon-star.svg" alt="" />
+                  <img src="./assets/images/icon-star.svg" alt="" />
+                </div>
+
+                <p>200+ developers joined already</p>
               </div>
-
-              <p>200+ developers joined already</p>
-              
             </div>
           </div>
-        </div>
 
-        <picture>
-          <source media="(min-width: 1024px)" srcset="./assets/images/image-hero-desktop.webp">
-          <source media="(min-width: 768px)" srcset="./assets/images/image-hero-tablet.webp">
-          <img src="./assets/images/image-hero-mobile.webp" alt="People reading books and talking">
-        </picture>
+          <picture>
+            <source
+              media="(min-width: 1024px)"
+              srcset="./assets/images/image-hero-desktop.webp"
+            />
+            <source
+              media="(min-width: 768px)"
+              srcset="./assets/images/image-hero-tablet.webp"
+            />
+            <img
+              src="./assets/images/image-hero-mobile.webp"
+              alt="People reading books and talking"
+            />
+          </picture>
+        </div>
       </div>
 
-      <div class="featuresContainer">
-        
+      <div class="featuresContainer reversed">
         <div class="featuresContent">
           <h2>Read together, grow together</h2>
           <ul>
@@ -81,9 +93,18 @@
           </ul>
         </div>
         <picture>
-        <source media="(min-width: 1024px)" srcset="./assets/images/image-read-together-desktop.webp">
-        <source media="(min-width: 768px)" srcset="./assets/images/image-read-together-tablet.webp">
-        <img src="./assets/images/image-read-together-mobile.webp" alt="Group of people reading books together">
+          <source
+            media="(min-width: 1024px)"
+            srcset="./assets/images/image-read-together-desktop.webp"
+          />
+          <source
+            media="(min-width: 768px)"
+            srcset="./assets/images/image-read-together-tablet.webp"
+          />
+          <img
+            src="./assets/images/image-read-together-mobile.webp"
+            alt="Group of people reading books together"
+          />
         </picture>
       </div>
 
@@ -107,9 +128,18 @@
 
         <div class="featuresImgWrapper">
           <picture>
-          <source media="(min-width: 1024px)" srcset="./assets/images/image-not-average-desktop.webp">
-          <source media="(min-width: 768px)" srcset="./assets/images/image-not-average-tablet.webp">
-          <img src="./assets/images/image-not-average-mobile.webp" alt="Group of people reading books together"/>
+            <source
+              media="(min-width: 1024px)"
+              srcset="./assets/images/image-not-average-desktop.webp"
+            />
+            <source
+              media="(min-width: 768px)"
+              srcset="./assets/images/image-not-average-tablet.webp"
+            />
+            <img
+              src="./assets/images/image-not-average-mobile.webp"
+              alt="Group of people reading books together"
+            />
           </picture>
           <img src="./assets/images/logos-tech.svg" alt="Technology Logos" />
         </div>
@@ -117,7 +147,7 @@
 
       <section class="journeySection">
         <h2>Your tech reading journey</h2>
-        <ol class="journeyList">
+        <ol>
           <li>
             <span>1</span>
             <h3>Choose your membership tier</h3>
@@ -151,8 +181,12 @@
             <h3>Starter</h3>
             <p class="price">$19<span class="pricePeriod">/month</span></p>
             <ul class="featuresList">
-              <li><img src="./assets/images/icon-check.svg" alt="" />1 book/month</li>
-              <li><img src="./assets/images/icon-check.svg" alt="" />Online forums</li>
+              <li>
+                <img src="./assets/images/icon-check.svg" alt="" />1 book/month
+              </li>
+              <li>
+                <img src="./assets/images/icon-check.svg" alt="" />Online forums
+              </li>
             </ul>
             <button class="subscribeBtn">Subscribe now</button>
           </div>
@@ -161,8 +195,13 @@
             <h3>Pro</h3>
             <p class="price">$29<span class="pricePeriod">/month</span></p>
             <ul class="featuresList">
-              <li><img src="./assets/images/icon-check.svg" alt="" />2 books/month</li>
-              <li><img src="./assets/images/icon-check.svg" alt="" />Virtual meetups</li>
+              <li>
+                <img src="./assets/images/icon-check.svg" alt="" />2 books/month
+              </li>
+              <li>
+                <img src="./assets/images/icon-check.svg" alt="" />Virtual
+                meetups
+              </li>
             </ul>
             <button class="subscribeBtn featuredBtn">Subscribe now</button>
           </div>
@@ -171,8 +210,13 @@
             <h3>Enterprise</h3>
             <p class="price">Custom</p>
             <ul class="featuresList">
-              <li><img src="./assets/images/icon-check.svg" alt="" />Team access</li>
-              <li><img src="./assets/images/icon-check.svg" alt="" />Private sessions</li>
+              <li>
+                <img src="./assets/images/icon-check.svg" alt="" />Team access
+              </li>
+              <li>
+                <img src="./assets/images/icon-check.svg" alt="" />Private
+                sessions
+              </li>
             </ul>
             <button class="subscribeBtn">Talk to us</button>
           </div>
@@ -180,14 +224,13 @@
       </section>
 
       <section class="testimonialSection">
-
         <div class="ratingStars testimonialRatingStars">
-        <img src="./assets/images/icon-star.svg" alt="" />
-        <img src="./assets/images/icon-star.svg" alt="" />
-        <img src="./assets/images/icon-star.svg" alt="" />
-        <img src="./assets/images/icon-star.svg" alt="" />
-        <img src="./assets/images/icon-star.svg" alt="" />
-        </div>  
+          <img src="./assets/images/icon-star.svg" alt="" />
+          <img src="./assets/images/icon-star.svg" alt="" />
+          <img src="./assets/images/icon-star.svg" alt="" />
+          <img src="./assets/images/icon-star.svg" alt="" />
+          <img src="./assets/images/icon-star.svg" alt="" />
+        </div>
 
         <blockquote>
           "This book club transformed my technical reading from a solitary
@@ -199,26 +242,29 @@
     </main>
     <footer>
       <div class="footerContent">
-      <h2>Ready to debug your reading list?</h2>
+        <h2>Ready to debug your reading list?</h2>
 
-      <button>Review membership options
-        <img src="./assets/images/icon-arrow-up.svg" alt="" />
-      </button>
+        <button>
+          Review membership options
+          <img src="./assets/images/icon-arrow-up.svg" alt="" />
+        </button>
 
-      <div class="reviewBlock">
-        <img src="./assets/images/image-avatars.webp" alt="" />
+        <div class="reviewBlock">
+          <img src="./assets/images/image-avatars.webp" alt="" />
 
-        <div class="reviewContent">
-          <div class="ratingStars footerRatingStars">
-          <img src="./assets/images/icon-star.svg" alt="" />
-          <img src="./assets/images/icon-star.svg" alt="" />
-          <img src="./assets/images/icon-star.svg" alt="" />
-          <img src="./assets/images/icon-star.svg" alt="" />
-          <img src="./assets/images/icon-star.svg" alt="" />
+          <div class="reviewContent">
+            <div class="ratingStars footerRatingStars">
+              <img src="./assets/images/icon-star.svg" alt="" />
+              <img src="./assets/images/icon-star.svg" alt="" />
+              <img src="./assets/images/icon-star.svg" alt="" />
+              <img src="./assets/images/icon-star.svg" alt="" />
+              <img src="./assets/images/icon-star.svg" alt="" />
+            </div>
+            <p class="footerReviewContentParagraph">
+              200+ developers joined already
+            </p>
           </div>
-          <p class="footerReviewContentParagraph">200+ developers joined already</p>
         </div>
-      </div>
       </div>
 
       <div class="footerBottom">

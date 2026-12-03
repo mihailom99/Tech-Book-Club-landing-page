@@ -35,6 +35,7 @@
     /*Gradients*/
     --gradient-text: linear-gradient(107deg, #FF8A60 -11.37%, #062630 61.84%);
     --gradient-btn-hover: linear-gradient(90deg, #FFE2D1 0%, #FFF5EF 100%);
+    --gradient-footer-btn-hover: linear-gradient(90deg, var(--neutral-700) 0%, var(--neutral-900) 100%);
 
 }
 
@@ -61,11 +62,10 @@ body{
 main{
     flex-grow: 1;
     width: 100%;
-    max-width: 1110px;
+    max-width: 1440px;
     display: flex;
     flex-direction: column;
     gap: 4rem;
-    
 }
 
 
@@ -81,14 +81,12 @@ img{
     background-color: var(--neutral-100);
     background-image: url("./assets/images/pattern-light-bg.svg");
     background-repeat: no-repeat;
-    
 }
 
 .heroContent{
     display: flex;
     flex-direction: column;
-    margin: 3rem 0 4rem;
-    
+    margin: 3rem 0 4rem; 
 }
 
 .heroContent button{
@@ -108,8 +106,6 @@ img{
     letter-spacing: -1px;
     color: var(--neutral-900);
     background-color: var(--salmon-50);
-
-    
 }
 
 .heroContent h1{
@@ -391,10 +387,10 @@ img{
 
 .subscribeBtn{
     
-    justify-content: center;
+    
     padding: 1.25rem 1.5rem;
     text-transform: uppercase;
-    margin: 2rem 0 1.25rem;
+    margin: 2rem 0 0;
     border-radius: 8px;
     border: 2px solid var(--neutral-900);
     font-family: "Martian Mono", monospace;
@@ -411,7 +407,7 @@ img{
     background-color: var(--neutral-100);
     background-image: url("./assets/images/pattern-glow.svg");
     background-repeat: no-repeat;
-    background-position: right -600px bottom -600px;;
+    background-position: right -600px bottom -600px;
 }
 
 .testimonialSection{
@@ -444,7 +440,7 @@ img{
 
 footer{
     width: 100%;
-    max-width: 1110px;
+    max-width: 1440px;
     background-color: var(--neutral-900);
     background-image: url("./assets/images/pattern-dark-bg.svg");
     display: flex;
@@ -631,6 +627,8 @@ font-size: 3.125rem;
     flex-direction: row;
     flex-wrap: wrap;
     
+    
+    
 }
     
 
@@ -675,6 +673,183 @@ align-items: center;
     justify-content: space-between;
 }
 
+}
 
+@media (min-width: 1024px){
+
+body{
+    gap: 7.5rem;
+}
+main{
+    gap: 7.5rem;
+}
+
+.heroContainer{
+    padding: 2rem 8.4375rem 5rem;
+    
+    
+}
+
+.heroDesktopDesignWrapper{
+    display: flex;
+    flex-direction: row;
+    gap: 4rem;
+    align-items: center;
+    margin: 5rem 0 0 0;
+    
+}
+
+.heroDesktopDesignWrapper > picture {
+    display: block;
+  }
+
+  .heroDesktopDesignWrapper > picture img {
+    width: 100%;
+    height: auto;
+  }
+
+.heroContent{
+    margin: 0;
+}
+
+.heroContent, .heroDesktopDesignWrapper picture{
+     flex: 1; min-width: 0; 
+}
+
+.heroContent button:hover{
+    cursor: pointer;
+    background: var(--gradient-btn-hover);
+}
+
+.featuresContainer{
+    display: flex;
+    flex-direction: row;
+    padding: 0 8.4375rem;
+    gap: 5rem;
+    align-items: center;
+}
+
+.featuresContainer.reversed{
+    flex-direction: row-reverse;
+}
+
+.featuresContent,
+  .featuresImgWrapper,
+  .featuresContainer > picture {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .featuresContainer picture img {
+    width: 100%;
+    height: auto;
+  }
+
+.featuresImgWrapper > img {
+    display: block;
+    position: absolute;
+    bottom: 35px;
+    left: -80px;
+    right: auto;
+    top: auto; 
+}
+
+.journeySection{
+    margin: 0rem 8.4375rem;
+    gap: 4rem;
+    align-items: center;
+}
+
+.journeySection h2{
+    text-align: center;
+    max-width: 16ch;
+}
+
+.journeySection ol{
+    display: flex;
+    flex-direction: row;
+    gap: 3rem;  
+}
+
+.journeySection img{
+    display: block;
+    position: absolute;
+    top: 4px;
+    right: 0px;
+}
+
+.journeySection li{
+    position: relative;
+    flex: 1;
+}
+
+.pricingSection{
+
+    gap: 4rem;
+    margin: 0rem 14rem;
+    align-items: center;
+}
+
+.pricingContainer{
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    flex-wrap: nowrap;
+}
+
+.pricingCard{
+    width: auto;
+    flex: 1;  
+}
+
+.pricingCard.pricingCardFeatured{
+    padding: 2.5rem 1.5rem;
+    flex: 1.2;
+}
+
+.subscribeBtn:hover{
+    cursor: pointer;
+    background: var(--gradient-btn-hover);
+}
+    
+.testimonialSection{
+    margin: 0rem 14rem;
+    align-items: center;
+}
+
+.testimonialSection blockquote{
+    text-align: center;
+}
+
+
+footer{
+    padding: 5rem 8.4375rem 1.5rem;
+}
+
+
+.footerContent h2{
+    max-width: 18ch;
+}
+
+.footerContent button:hover{
+    cursor: pointer;
+    background: var(--gradient-footer-btn-hover);
+}
+
+.heroContent button:focus-visible,
+.subscribeBtn:focus-visible{
+    outline: 2px solid var(--neutral-900);
+    outline-offset: 3px;
+}
+
+.footerContent button:focus-visible{
+    outline: 2px solid var(--neutral-0);
+    outline-offset: 3px;
+}
+
+.footerSocials a:hover{
+    opacity: 0.65;
+}
 
 }
+
